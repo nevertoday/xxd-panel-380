@@ -1,0 +1,114 @@
+{
+  "skill_description": "XXD Panel 380｜Striped Crayon Journal: pairs the photograph with a crayon-doodle journal illustration on a cool grey-white ground. It distils the subject and one object into a large and a small simple doodled form in wobbly crayon contours with occasional solid black fills, crossing the edge of a hard-edged rectangle of fine pastel horizontal stripes softened from the photo's dominant colour. Offset to the lower right for an L-shaped upper-left margin, the block anchors the large form at upper left, the small object at lower right, a few sparse marks, and three stepped crayon lines noting concrete details from the photo (simplified characters when Chinese). Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-380 or asks for a crayon doodle journal, pastel striped block or childlike line sketch from a photo.",
+  "short_description": "条纹蜡笔手账：把照片主体和一件小物画成出框蜡笔涂鸦，落在一块淡彩细横条纹底板上",
+  "zh-CN": {
+    "name": "条纹蜡笔手账",
+    "tagline": "把照片主体和一件小物画成出框蜡笔涂鸦，落在一块淡彩细横条纹底板上。",
+    "look": "上半保留原照片的真实摄影风貌，下半铺着冷灰白底色，把照片里的主体和一件物件提炼成一大一小两个简笔涂鸦小形。画面用抖动的蜡笔线条勾勒，局部实心涂黑，背后衬着一块硬边细横条纹矩形色块，松动的线描越过规整的条纹边界叠压出框；条纹色相取自照片主色并淡化成洁净通透的高调粉彩，整体弱对比统调，只用黑色蜡笔线作强调。条纹矩形偏置在右下，左上留出L形留白，大形跨压矩形左上角，小物件落在对角右下配重成非对称平衡，四周稀疏点缀几枚小记号。矩形上部用同一支蜡笔写下三短行逐行阶梯错位的手账随记，只记照片里的具体物件、动作或地点，不写感悟，使用中文时一律用简体。",
+    "traits": [
+      "冷灰白底与细横条纹色块",
+      "蜡笔颤线与局部实心涂黑",
+      "大形出框与对角小物配重",
+      "高调粉彩弱对比统调",
+      "阶梯错位三短行蜡笔手记"
+    ],
+    "good": [
+      "主体明确、旁边带一件可认物件的照片：手捧苹果的人、窗台垫子上的猫、拿着蘸水笔的手",
+      "色系干净、有一个鲜明主色的日常场景：紫毛衣与丁香花、雨窗绿意、雪坡松树",
+      "带有轻快动作或小物件的生活片段：撑伞走过廊下、桌边喝茶、路边停着的单车"
+    ],
+    "poor": [
+      "人物众多、景物塞满却挑不出一个主角和一件配角物件的杂乱合影或街景",
+      "想保留写实细节、强烈明暗反差、厚重深色底或精致光影质感的需求",
+      "想把涂鸦规矩地装在框内不越界，或想写长段抒情句子、人生感悟的需求"
+    ]
+  },
+  "en": {
+    "name": "Striped Crayon Journal",
+    "tagline": "Turns your photo's subject and one object into crayon doodles breaking across a pastel striped block.",
+    "look": "The upper half keeps the photograph in its true look, while the lower half places a crayon-doodle journal illustration on a cool grey-white ground, distilling the subject and one object from the photo into two simple forms, one large and one small. Wobbly crayon contours and occasional solid black fills sit against a hard-edged rectangle of fine horizontal stripes, with the loose linework crossing the tidy striped edge to break out of its frame; the stripes soften the photo's dominant colour into clean, translucent high-key pastels unified in low contrast, leaving only the black line as accent. Offset toward the lower right, the striped rectangle opens an L-shaped margin at the upper left; the large form straddles its upper-left corner, the small object sits in the opposite lower-right corner as an asymmetric counterweight, and a few sparse marks dot the space around them. Across the upper part of the rectangle, the same crayon writes three short, stepped lines of casual journal notes naming concrete objects, actions or places from the photo rather than reflections or life lessons, using simplified characters whenever Chinese is chosen.",
+    "traits": [
+      "Cool grey-white ground and fine horizontal stripes",
+      "Wobbly crayon contours with solid black fills",
+      "Out-of-frame subject and lower-right object",
+      "Clean high-key pastel palette in low contrast",
+      "Three stepped lines of crayon journal notes"
+    ],
+    "good": [
+      "Photos with a clear main subject and one recognisable companion object: a person holding an apple, a cat on a window cushion, a hand with a dip pen",
+      "Everyday scenes with a clear dominant colour that softens well into stripes: lilacs and a knit jumper, a rainy window, snowy pines",
+      "Lighthearted daily moments with a simple action or prop: walking under an umbrella, a cup on a table, a bicycle by a wall"
+    ],
+    "poor": [
+      "Crowded group shots or dense scenes where no single subject and one companion object stand out",
+      "Requests for realistic detail, high-contrast lighting, dark heavy grounds or polished rendering",
+      "Requests to keep the drawing tidy inside the border, or to add long captions and life reflections"
+    ]
+  },
+  "ja": {
+    "name": "横縞クレヨン手帳",
+    "tagline": "写真の主体と小物をクレヨン画にまとめ、淡い横縞の矩形からはみ出す手帳風に仕立てます。",
+    "look": "上半分は元の写真の自然な写りのまま残し、下半分は冷たい灰白の地に、写真の主体と身近な品ひとつを大小ふたつの簡素な線画にまとめたクレヨン手帳風の挿絵を置きます。揺れるクレヨンの輪郭線と部分的な黒のベタ塗りを、くっきりした縁の細い横縞の矩形に重ねてゆるやかな線を枠の外へはみ出させ、横縞には写真の主色を淡くほどいた澄んだパステル調を用いて対比を抑え、黒線だけを際立たせます。縞の矩形を右下へ寄せて左上にL字の余白をひらき、大きな主体が左上角をまたぎ、小さな品が対角の右下でつり合いを取り、周囲に小さな印をまばらに添えます。矩形の上部には同じクレヨンで短い手書きのメモを三行、段違いに並べて写真の具体的な物や動き、場所だけを記し、感想や教訓は入れず、中国語を使うときは簡体字にします。",
+    "traits": [
+      "冷たい灰白の地と細い横縞の矩形",
+      "揺れるクレヨン線と部分の黒ベタ",
+      "枠を越える大形と右下の小物",
+      "澄んだ淡彩と黒線だけの強調",
+      "段違いの三行クレヨン手書きメモ"
+    ],
+    "good": [
+      "主体と添える品ひとつがはっきりした写真：りんごを持つ人、窓辺のクッションの猫、つけペンを持つ手",
+      "横縞に淡く溶かしやすい主色のある日常風景：ライラックの花束、雨粒の窓、雪の松林",
+      "軽い動きや小道具が生きる場面：傘をさして歩く姿、机の上のお茶、壁際の自転車"
+    ],
+    "poor": [
+      "大人数や物がぎっしり並び、主体と小物ひとつに絞りにくい場面",
+      "写実的な細部、強い明暗差、暗く重い地色や精緻な質感を残したい場合",
+      "絵を枠内にきっちり収めたい場合や、長い感想・人生訓の文章を入れたい場合"
+    ]
+  },
+  "ko": {
+    "name": "가로줄 크레용 수첩",
+    "tagline": "사진 속 주체와 작은 물건 하나를 틀 밖으로 넘치는 크레용 낙서로 옮겨 파스텔 가로줄 위에 얹습니다.",
+    "look": "위쪽은 원래 사진의 자연스러운 모습을 그대로 두고, 아래쪽은 차분한 회백색 바닥 위에 사진의 주체와 물건 하나를 크고 작은 두 가지 간결한 낙서 형태로 추려 크레용 수첩 일러스트로 그려냅니다. 흔들리는 크레용 윤곽선과 군데군데 채운 검은 면을 경계가 또렷한 가는 가로줄 직사각형에 겹쳐 느슨한 선이 반듯한 줄무늬 테두리를 넘어 밖으로 뻗어 나가며, 사진의 주된 색을 맑고 연한 파스텔 톤 가로줄로 풀어내어 전체 대비를 낮추고 검은 선만으로 포인트를 줍니다. 줄무늬 직사각형은 오른쪽 아래로 치우쳐 왼쪽 위에 L자형 여백을 열어 두고, 큰 형태가 사각형의 왼쪽 위 모서리를 가로지르며 작은 물건이 맞은편 오른쪽 아래에 놓여 비대칭 균형을 이루고, 둘레에 작은 기호 몇 개가 성글게 흩어집니다. 사각형 위쪽에는 같은 크레용으로 짧은 손글씨 메모를 세 줄, 계단처럼 어긋나게 적어 사진 속 구체적인 사물이나 동작, 장소만 기록하며 감상이나 교훈은 넣지 않고 중국어를 쓸 때는 간체자를 사용합니다.",
+    "traits": [
+      "회백색 바닥과 가는 가로줄 사각형",
+      "흔들리는 크레용 선과 부분 검정 채움",
+      "틀을 넘는 큰 주체와 오른쪽 아래 소품",
+      "맑은 파스텔 저대비와 검은 선 강조",
+      "계단식 세 줄 크레용 손글씨 메모"
+    ],
+    "good": [
+      "주체와 곁들일 물건 하나가 분명한 사진: 사과를 든 사람, 창가 방석 위의 고양이, 딥펜을 쥔 손",
+      "가로줄로 부드럽게 풀어내기 좋은 주된 색이 있는 일상 장면: 라일락 꽃다발, 빗방울 맺힌 창, 눈 덮인 소나무",
+      "가벼운 동작이나 소품이 돋보이는 순간: 우산을 쓰고 걷는 모습, 탁자 위 찻잔, 담벼락 옆 자전거"
+    ],
+    "poor": [
+      "사람이 많거나 요소가 가득해 하나의 주체와 소품 하나로 추리기 어려운 복잡한 장면",
+      "사실적인 세부 묘사, 강한 명암 대비, 어둡고 무거운 배경이나 정교한 질감을 원하는 경우",
+      "그림을 테두리 안에 반듯하게 가두거나, 긴 감상문과 교훈적인 문구를 넣고 싶은 경우"
+    ]
+  },
+  "ar": {
+    "name": "مفكرة مخططة بأقلام الشمع",
+    "tagline": "يحوّل العنصر الرئيس وغرضاً واحداً من صورتك إلى رسوم شمعية تخرج عن إطار مستطيل خطوط باستيل ناعمة.",
+    "look": "يحتفظ النصف العلوي بالمظهر الفوتوغرافي الأصيل للصورة، بينما يحوّل النصف السفلي المشهد إلى رسم مفكرة بأقلام الشمع على أرضية رمادية مائلة إلى البياض البارد، فيختزل العنصر الرئيس وغرضاً واحداً من الصورة في شكلين مبسّطين، أحدهما كبير والآخر صغير. تُرسم الكتلتان بخطوط شمعية مهتزّة مع تعبئات سوداء مصمتة محدودة فوق مستطيل حادّ الحواف من خطوط أفقية دقيقة، بحيث تعبر الخطوط الحرّة حافة المستطيل وتخرج عن إطاره؛ ويُستمدّ لون الخطوط من اللون الغالب في الصورة بعد تخفيفه إلى درجات باستيل فاتحة صافية ومنخفضة التباين، فلا يبرز فيها سوى الخط الأسود. ينزاح المستطيل المخطّط نحو الأسفل واليمين تاركاً فراغاً على هيئة حرف L في الأعلى واليسار، فيمتدّ الشكل الكبير فوق الزاوية العليا اليسرى للمستطيل ويستقرّ الغرض الصغير في الزاوية السفلى اليمنى المقابلة لتحقيق توازن غير متماثل، وتتناثر حولهما بضع علامات صغيرة متباعدة. وفي أعلى المستطيل تُكتب بقلم الشمع نفسه ثلاثة سطور قصيرة متدرّجة الإزاحة تسجّل غرضاً ملموساً أو حركةً أو مكاناً من الصورة من دون خواطر أو عبر، وتُكتب الصينية بالحروف المبسّطة متى استُخدمت.",
+    "traits": [
+      "أرضية رمادية باردة ومستطيل خطوط دقيقة",
+      "خطوط شمعية مهتزّة وتعبئة سوداء محدودة",
+      "عنصر كبير خارج الإطار وغرض صغير مقابل",
+      "ألوان باستيل صافية بتباين منخفض",
+      "ثلاثة سطور شمعية قصيرة متدرّجة"
+    ],
+    "good": [
+      "صور ذات عنصر رئيس واضح وغرض مرافق مميّز: شخص يحمل تفاحة، قطة على وسادة عند النافذة، يد تمسك قلماً",
+      "مشاهد يومية ذات لون غالب واضح يسهل تخفيفه إلى خطوط: باقة ليلك مع كنزة، قطرات مطر على زجاج، أشجار صنوبر في الثلج",
+      "لحظات خفيفة تتضمّن حركة بسيطة أو غرضاً واضحاً: مشي تحت مظلة، فنجان على طاولة، دراجة بجانب جدار"
+    ],
+    "poor": [
+      "اللقطات المزدحمة أو المشاهد المكتظّة التي يصعب فيها اختيار عنصر واحد وغرض مرافق واحد",
+      "الرغبة في تفاصيل واقعية دقيقة أو تباين ضوئي حادّ أو خلفيات داكنة ثقيلة",
+      "الرغبة في حصر الرسم بدقّة داخل الإطار، أو إضافة عبارات طويلة وخواطر وعبر"
+    ]
+  }
+}
